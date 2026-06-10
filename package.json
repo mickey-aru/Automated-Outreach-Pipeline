@@ -1,0 +1,17 @@
+{
+  "name": "outreach-pipeline",
+  "version": "1.0.0",
+  "description": "Automated cold-outreach pipeline: seed domain → lookalike companies → decision-makers → verified emails → personalized outreach",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1",
+    "inquirer": "^8.2.6"
+  }
+}
